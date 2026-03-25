@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sprint Report - CEI.APAC1 26.2 I4</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="CEI-logo.png" alt="CEI Logo" class="header-logo">
+            <h1>🚀 Sprint Report</h1>
+            <h2>CEI.APAC1 – 26.2 I4</h2>
+            <div class="dates">
+                <strong>Sprint Start:</strong> 11/Mar/26 | <strong>Sprint End:</strong> 24/Mar/26
+            </div>
+        </div>
+
+        <div class="slide-navigation">
+            <button class="nav-btn active" onclick="showSlide(1)">📊 Sprint Stats</button>
+            <button class="nav-btn" onclick="showSlide(2)">📈 Burndown Chart</button>
+            <button class="nav-btn" onclick="showSlide(3)">⚡ Velocity Chart</button>
+            <button class="nav-btn" onclick="showSlide(4)">🔄 Items Moved</button>
+            <button class="nav-btn" onclick="showSlide(5)">📝 Major Work</button>
+            <button class="nav-btn" onclick="showSlide(6)">🏆 Wall of Fame</button>
+        </div>
+
+        <!-- Slide 1: Sprint Stats -->
+        <div class="slide active" id="slide1">
+            <div class="card">
+                <div class="card-header">📊 Sprint Statistics</div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-label">Initial Commitment</div>
+                        <div class="stat-value">30 SP</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Final Commitment</div>
+                        <div class="stat-value">36 SP</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Delivered</div>
+                        <div class="stat-value">30 SP</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Carryover</div>
+                        <div class="stat-value">6 SP</div>
+                    </div>
+                </div>
+
+                <div class="summary-box">
+                    <strong>🎯 Delivery Success Rate: 83.33%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="deliveryProgress" style="width: 83.33%">
+                        30/36 Story Points Delivered
+                    </div>
+                </div>
+
+                <div class="defect-section">
+                    <h3 style="margin-bottom: 15px; color: var(--text-primary);">🔧 Efforts on Defect Triaging/Fixing</h3>
+                    <div class="defect-grid">
+                        <div class="defect-item">
+                            <span class="defect-label">Bugs</span>
+                            <span class="defect-count">12</span>
+                        </div>
+                        <div class="defect-item">
+                            <span class="defect-label">Deployments</span>
+                            <span class="defect-count">0</span>
+                        </div>
+                        <div class="defect-item">
+                            <span class="defect-label">Work Orders</span>
+                            <span class="defect-count">3</span>
+                        </div>
+                        <div class="defect-item">
+                            <span class="defect-label">WAF/Watcher Defects</span>
+                            <span class="defect-count">2</span>
+                        </div>
+                    </div>
+                    <div style="margin-top: 20px; padding: 15px; background: white; border-radius: 10px;">
+                        <p style="font-size: 1.1rem;"><strong>📝 Note:</strong> Work Orders - Adding diameter accounts in datalake</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px; padding: 25px; background: var(--light); border-radius: 15px;">
+                    <h3 style="margin-bottom: 15px;">📊 Sprint Commitment Analysis</h3>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">
+                        Total increase: <span class="badge badge-info">+6 Story Points</span><br>
+                        <strong>Final commitment increased from 30 to <span class="badge badge-warning">36 Story Points</span></strong>
+                    </p>
+                </div>
+
+                <div style="margin-top: 20px; padding: 25px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 15px; color: white;">
+                    <h3 style="margin-bottom: 15px;">🔄 Carryover Items</h3>
+                    <p style="font-size: 1.1rem; line-height: 2;">
+                        <strong>Total: 6 Story Points</strong> carried over for QA and Spike<br>
+                        • <a href="https://dev.azure.com/CSGDevOpsAutomation/CSG-Wk-Mgmt/_workitems/edit/1048736" target="_blank" style="color: #ffd700; text-decoration: none; font-weight: 600;">1048736</a> & <a href="https://dev.azure.com/CSGDevOpsAutomation/CSG-Wk-Mgmt/_workitems/edit/1017682" target="_blank" style="color: #ffd700; text-decoration: none; font-weight: 600;">1017682</a> - 2 SP for QA<br>
+                        • <a href="https://dev.azure.com/CSGDevOpsAutomation/CSG-Wk-Mgmt/_workitems/edit/1053124" target="_blank" style="color: #ffd700; text-decoration: none; font-weight: 600;">1053124</a> - 1 SP for QA<br>
+                        • <a href="https://dev.azure.com/CSGDevOpsAutomation/CSG-Wk-Mgmt/_workitems/edit/1070775" target="_blank" style="color: #ffd700; text-decoration: none; font-weight: 600;">1070775</a> - 1 SP for Spike<br>
+                        • <a href="https://dev.azure.com/CSGDevOpsAutomation/CSG-Wk-Mgmt/_workitems/edit/1048742" target="_blank" style="color: #ffd700; text-decoration: none; font-weight: 600;">1048742</a> - 2 SP for Spike
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Burndown Chart -->
+        <div class="slide" id="slide2">
+            <div class="card">
+                <div class="card-header">📈 Burndown Chart</div>
+                
+                <div class="image-container" style="text-align: center;">
+                    <img src="Burndown26.2.I4.png" alt="Burndown Chart - Sprint 26.2 I4" class="uploaded-image" style="display: block;">
+                </div>
+                
+                <div style="margin-top: 20px; padding: 20px; background: var(--light); border-radius: 10px; text-align: center;">
+                    <p style="font-size: 1rem; color: var(--text-secondary);"><em>Note: No native burndown chart in ADO - visualization provided above</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Velocity Chart -->
+        <div class="slide" id="slide3">
+            <div class="card">
+                <div class="card-header">⚡ Velocity Chart - 26.2 Release</div>
+                
+                <div class="velocity-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Iteration</th>
+                                <th>Actual Committed</th>
+                                <th>Actual Delivered</th>
+                                <th>Planned Capacity</th>
+                                <th>Planned v/s Delivered</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>26.2.I1</strong></td>
+                                <td>42</td>
+                                <td>37.5</td>
+                                <td>34</td>
+                                <td class="positive">+10.29% ⬆️</td>
+                            </tr>
+                            <tr>
+                                <td><strong>26.2.I2</strong></td>
+                                <td>52</td>
+                                <td>51</td>
+                                <td>33</td>
+                                <td class="positive">+54.55% ⬆️</td>
+                            </tr>
+                            <tr>
+                                <td><strong>26.2.I3</strong></td>
+                                <td>44</td>
+                                <td>39</td>
+                                <td>32</td>
+                                <td class="positive">+21.88% ⬆️</td>
+                            </tr>
+                            <tr class="highlight-row">
+                                <td><strong>26.2.I4</strong></td>
+                                <td>36</td>
+                                <td>30</td>
+                                <td>30</td>
+                                <td class="neutral">0% ➡️</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div style="margin-top: 30px; text-align: center;">
+                    <img src="Velocity26.2.I4.png" alt="Velocity Chart - 26.2 Release" class="uploaded-image" style="display: block; margin: 0 auto;">
+                </div>
+
+                <div style="margin-top: 30px; padding: 25px; background: var(--light); border-radius: 15px;">
+                    <h3 style="margin-bottom: 20px;">📊 Velocity Analysis</h3>
+                    
+                    <div class="metric-comparison">
+                        <span class="metric-label">Average Committed (26.2)</span>
+                        <span class="metric-value" style="color: var(--primary-color);">43.5 SP</span>
+                    </div>
+                    
+                    <div class="metric-comparison">
+                        <span class="metric-label">Average Delivered (26.2)</span>
+                        <span class="metric-value" style="color: var(--success-color);">39.4 SP</span>
+                    </div>
+                    
+                    <div class="metric-comparison">
+                        <span class="metric-label">I4 Delivery Rate</span>
+                        <span class="metric-value" style="color: var(--warning-color);">83.33% 📊</span>
+                    </div>
+                </div>
+
+                <div style="margin-top: 20px; padding: 25px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 15px; color: white; text-align: center;">
+                    <h3 style="margin-bottom: 10px;">🎯 Key Insight</h3>
+                    <p style="font-size: 1.2rem;">I4 met the planned capacity target with 30 points delivered against 30 planned (0% variance)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Items Moved -->
+        <div class="slide" id="slide4">
+            <div class="card">
+                <div class="card-header">🔄 Items Moved to Other Teams</div>
+                
+                <div class="image-container" style="text-align: center;">
+                    <img src="ItemsMoved26.2.I4.png" alt="Items Moved to Other Teams - Sprint 26.2 I4" class="uploaded-image" style="display: block;">
+                </div>
+                
+                <div style="margin-top: 20px; padding: 20px; background: var(--light); border-radius: 10px;">
+                    <h4 style="margin-bottom: 10px;">📋 Items Transfer Summary</h4>
+                    <p style="font-size: 1rem; color: var(--text-secondary);">Work items reassigned to appropriate teams for better alignment and expertise utilization</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Major Work Items -->
+        <div class="slide" id="slide5">
+            <div class="card">
+                <div class="card-header">📝 Major Work Items</div>
+                
+                <h3 style="margin-bottom: 20px; color: var(--primary-color);">🐛 Major PD Covered</h3>
+                <ul class="story-list">
+                    <li class="story-item">
+                        <a href="https://dev.azure.com/CSGDevOpsAutomation/CSG-Wk-Mgmt/_workitems/edit/1048736" target="_blank" class="story-link">
+                            🔗 1048736
+                        </a>
+                        <div class="story-desc">Incorrect bill cycle days</div>
+                        <div style="margin-top: 10px;">
+                            <span class="badge badge-warning">⚠️ Carried Over for QA</span>
+                        </div>
+                    </li>
+                    <li class="story-item">
+                        <a href="https://dev.azure.com/CSGDevOpsAutomation/CSG-Wk-Mgmt/_workitems/edit/1049305" target="_blank" class="story-link">
+                            🔗 1049305
+                        </a>
+                        <div class="story-desc">Obj reference error in SubscriberOffering and ConvergentBillerService APIs</div>
+                    </li>
+                    <li class="story-item">
+                        <a href="https://dev.azure.com/CSGDevOpsAutomation/CSG-Wk-Mgmt/_workitems/edit/1072929" target="_blank" class="story-link">
+                            🔗 1072929
+                        </a>
+                        <div class="story-desc">Additional Property page not loading</div>
+                    </li>
+                </ul>
+
+                <h3 style="margin: 30px 0 20px; color: var(--secondary-color);">🔬 Design Spikes Closed/In Progress</h3>
+                <ul class="story-list">
+                    <li class="story-item">
+                        <a href="https://dev.azure.com/CSGDevOpsAutomation/CSG-Wk-Mgmt/_workitems/edit/1015731" target="_blank" class="story-link">
+                            🔗 1015731
+                        </a>
+                        <div class="story-desc">828888 - Allow Service Attributes and Inventory to be Updated on a Suspended Service</div>
+                    </li>
+                    <li class="story-item">
+                        <a href="https://dev.azure.com/CSGDevOpsAutomation/CSG-Wk-Mgmt/_workitems/edit/1048742" target="_blank" class="story-link">
+                            🔗 1048742
+                        </a>
+                        <div class="story-desc">828200 - Clean Up Discount Expiry</div>
+                        <div style="margin-top: 10px;">
+                            <span class="badge badge-warning">⚠️ Carried Over for Spike</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 6: Wall of Fame -->
+        <div class="slide" id="slide6">
+            <div class="wall-of-fame">
+                <div class="fame-header">
+                    🏆 Wall of Fame 🏆
+                </div>
+                
+                <div class="fame-grid">
+                    <div class="fame-card">
+                        <span class="fame-emoji">🔬</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Raj</span> for completing spikes for <span class="highlight">828888</span> and <span class="highlight">828200</span>. For being on top with all the discussions and drafting them into meaningful stories! 📋
+                        </div>
+                    </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">⚡</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Ambika</span> for completing feature development for <span class="highlight">828406</span>! Outstanding execution and delivery! 🚀
+                        </div>
+                    </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">🐛</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Raj</span> for quickly triaging almost all bugs and providing quick initial insights! Exceptional problem-solving skills! 🔍
+                        </div>
+                    </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">🔧</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Raj</span> and <span class="highlight">Parthiban</span> for quickly identifying verification hook issue for remove offer! Great teamwork! 🤝
+                        </div>
+                    </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">🌐</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Raj</span> and <span class="highlight">Ravikiran</span> for identifying and fixing issues in Additional property page. Extending support in cross regions! 🗺️
+                        </div>
+                    </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">✅</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Parthiban</span> for completing End to end for feature <span class="highlight">828406 (Service Attributes Grouping and Hide from Initial Order)</span>! Comprehensive delivery! 🎯
+                        </div>
+                    </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">📊</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Harshita</span> for completing End to end for feature <span class="highlight">834546 (Customer care usage detail view)</span>! Excellent work! 💻
+                        </div>
+                    </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">🎬</span>
+                        <div class="fame-text">
+                            Thanks to <span class="highlight">Parthiban</span> for timely internal feature demo for <span class="highlight">828194 (Idempotency Feature)</span>! Great presentation! 🎥
+                        </div>
+                    </div>
+
+                    <div class="fame-card ai-corner">
+                        <span class="fame-emoji">🤖</span>
+                        <div class="fame-text">
+                            <strong style="color: #ffd700; font-size: 1.2rem;">AI Corner - I4 Stats</strong><br><br>
+                            <span class="highlight">Casual Users:</span> Ambika, Nikhil, Raj (Maintaining position) 📝<br>
+                            <span class="highlight">Passive Users:</span> Gargi, Harshita 👀<br>
+                            <span class="highlight">Engaged:</span> Parthiban, Pavan (Active → Engaged - Promotion! 🎉)
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 50px; text-align: center; font-size: 1.5rem; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);">
+                    <p>✨ Outstanding work this sprint, Team! ✨</p>
+                    <p style="margin-top: 15px; font-size: 2rem;">🎉 🎊 🎈 🎆 ✨</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Sprint Report Generated for CEI.APAC1 – 26.2 I4</p>
+            <p style="margin-top: 10px; opacity: 0.8;">Sprint Period: 11/Mar/26 - 24/Mar/26</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
